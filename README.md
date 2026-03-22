@@ -51,10 +51,10 @@ Tomato_Leaf_Mold
 
 ## Intended Users
 
-. Smallholder farmers
-. Agricultural extension officers
-. Farming cooperatives
-. Agricultural researchers & NGOs working on food security
+- Smallholder farmers
+- Agricultural extension officers
+- Farming cooperatives
+- Agricultural researchers & NGOs working on food security
 
 ## How is it used?
 
@@ -74,22 +74,22 @@ AgroGuard AI is designed as a simple mobile or web-based tool that allows farmer
 
 AgroGuard AI relies on agricultural image datasets used in plant pathology research.
 
-Primary datasets include:
+### Primary datasets include:
 
-PlantVillage Dataset
-https://www.kaggle.com/datasets/emmarex/plantdisease
+**PlantVillage Dataset**
+- https://www.kaggle.com/datasets/emmarex/plantdisease
 
-FAO Agricultural Data
-https://www.fao.org/faostat
+**FAO Agricultural Data**
+- https://www.fao.org/faostat
 
-World Bank Agriculture Data
-https://data.worldbank.org
+**World Bank Agriculture Data**
+- https://data.worldbank.org
 
 These datasets include thousands of labeled images of plant leaves with diseases affecting crops such as:
 
-tomato
-potato
-pepper
+- tomato
+- potato
+- pepper
 
 ### Example dataset structure:
 
@@ -116,7 +116,7 @@ Instead of training from scratch, the model uses transfer learning, which allows
 
 ### Pretrained architecture:
 
-. MobileNetV2
+- MobileNetV2
 
 It is lightweight, has high accuracy, and it works well on mobile devices. 
 
@@ -206,12 +206,12 @@ model.compile(
 
 ### Tech Stack
 
-. Python
-. TensorFlow / Keras
-. NumPy
-. Streamlit
-. Matplotlib / Seaborn
-. Pillow
+- Python
+- TensorFlow / Keras
+- NumPy
+- Streamlit
+- Matplotlib / Seaborn
+- Pillow
 
 ## Model Performance Summary
 
@@ -286,15 +286,15 @@ The model demonstrates strong generalization across multiple crop types using tr
 
 ### Sample predictions:
 
-Potato (early blight)
+**Potato (early blight)**
 
 ![Potato early blight](results/sample_predictions/potato_early_blight.png)
 
-Potato (healthy)
+**Potato (healthy)**
 
 ![Potato healthy](results/sample_predictions/potato_healthy.png)
 
-Potato (late blight)
+**Potato (late blight)**
 
 ![Potato late blight](results/sample_predictions/potato_late_blight.png)
 
@@ -358,12 +358,12 @@ Generally, AI predictions should be used as decision support not as a replacemen
 
 Future versions of AgroGuard AI could evolve into a full agricultural intelligence platform.
 
-Possible improvements may include:
+### Possible improvements may include:
 
-. Pest detection models.
-. Integration with satellite crop monitoring.
-. Integration with agricultural extension services.
-. Multilingual support for African languages.
+- Pest detection models.
+- Integration with satellite crop monitoring.
+- Integration with agricultural extension services.
+- Multilingual support for African languages.
 
 With additional data and partnerships, the system could scale to support more African crops and more farmers across multiple African countries.
 
@@ -373,19 +373,19 @@ Machine Learning, Deep learning, Transfer learning, Computer Vision, Data Scienc
 
 ## Acknowledgments
 
-PlantVillage Dataset
-https://www.kaggle.com/datasets/emmarex/plantdisease
+**PlantVillage Dataset**
+- https://www.kaggle.com/datasets/emmarex/plantdisease
 
-Food and Agriculture Organization
-https://www.fao.org
+**Food and Agriculture Organization**
+- https://www.fao.org
 
-World Bank Open Data
-https://data.worldbank.org
+**World Bank Open Data**
+- https://data.worldbank.org
 
 Research inspiration from global work in AI-powered precision agriculture.
 
 ## Project Owner
 
-Name: Ndudi-Okehi Ndudi
-Email: ndudiokehi@gmail.com
-Linkedin: www.linkedin.com/in/ndudi-okehi/813139370
+- **Name:** Ndudi-Okehi Ndudi
+- **Email:** ndudiokehi@gmail.com
+- **Linkedin:** www.linkedin.com/in/ndudi-okehi/813139370
