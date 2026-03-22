@@ -33,21 +33,20 @@ To make the system strong, I leveraged on some real agricultural datasets.
 3. Real-world crop images
 
 ### Target crops for the first version:
-
-Crop	Importance in Africa
-
-Tomato	Important vegetable crop
-Potato	Key crop in East Africa
-Pepper	Widely farmed vegetable
-
+```
+| Crop   | Importance in Africa           |
+|--------|--------------------------------|
+| Tomato | Important vegetable crop       |
+| Potato | Key crop in East Africa        |
+| Pepper | Widely farmed vegetable        |
+```
 Each crop will include healthy + multiple disease classes.
 
 ### Example classification labels:
 
-Tomato_Healthy
-Tomato_Early_Blight
-Tomato_Late_Blight
-Tomato_Leaf_Mold
+- Tomato_Healthy
+- Tomato_Early_Blight
+- Tomato_Late_Blight
 
 ## Intended Users
 
